@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Auth\ChangePasswordController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\Auth\LoginController;
@@ -16,5 +17,6 @@ Route::post('/login', LoginController::class);
 
 Route::middleware('auth')->group(function () {
     Route::view('/profile', 'auth.profile')->name('profile');
+    Route::post('/change_password', ChangePasswordController::class);
     Route::post('/logout', LogoutController::class)->name('logout');
 });

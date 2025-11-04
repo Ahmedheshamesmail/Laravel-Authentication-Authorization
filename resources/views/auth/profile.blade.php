@@ -65,7 +65,7 @@
 
             <div id="passwordTab" class="tab-content hidden">
                 <h2 class="text-xl font-semibold mb-4">Change Password</h2>
-                <form action="{{url('change-password')}}" method="POST">
+                <form action="{{url('change_password')}}" method="POST">
                     @csrf
                     <div class="mb-4">
                         <label for="current_password" class="block text-gray-300">Current Password</label>
